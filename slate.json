@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "currentWeek": 13,
+ "currentWeek": 14,
  "weeks": {
   "3": {
    "games": [
@@ -4329,6 +4329,71 @@
      "h1": 3
     }
    }
+  },
+  "14": {
+   "games": [
+    {
+     "id": "401869533",
+     "away": "TTU",
+     "home": "UTAH",
+     "awayName": "Texas Tech",
+     "homeName": "Utah",
+     "awayColor": "#da291c",
+     "homeColor": "#be0000",
+     "awayRank": 9,
+     "homeRank": 2,
+     "kickoff": "2026-12-05T01:00:00Z",
+     "spread": -2.5,
+     "total": 61.5,
+     "network": "ABC"
+    },
+    {
+     "id": "401858318",
+     "away": "WAKE",
+     "home": "MIA",
+     "awayName": "Wake Forest",
+     "homeName": "Miami",
+     "awayColor": "#ceb888",
+     "homeColor": "#f47423",
+     "awayRank": 7,
+     "homeRank": 6,
+     "kickoff": "2026-12-05T17:00:00Z",
+     "spread": -3,
+     "total": 56.5,
+     "network": "ABC"
+    },
+    {
+     "id": "401869545",
+     "away": "TEX",
+     "home": "UGA",
+     "awayName": "Texas",
+     "homeName": "Georgia",
+     "awayColor": "#af5c37",
+     "homeColor": "#ba0c2f",
+     "awayRank": 3,
+     "homeRank": 1,
+     "kickoff": "2026-12-05T21:00:00Z",
+     "spread": -8.5,
+     "total": 43.5,
+     "network": "ABC"
+    },
+    {
+     "id": "401869534",
+     "away": "UCLA",
+     "home": "IU",
+     "awayName": "UCLA",
+     "homeName": "Indiana",
+     "awayColor": "#2774ae",
+     "homeColor": "#970310",
+     "awayRank": 14,
+     "homeRank": 11,
+     "kickoff": "2026-12-06T01:00:00Z",
+     "spread": -14,
+     "total": 38.5,
+     "network": "Fox"
+    }
+   ],
+   "results": null
   }
  }
 }
